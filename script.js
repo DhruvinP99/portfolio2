@@ -1,15 +1,23 @@
+const bootSequence = document.getElementById("boot-sequence");
+const bootProgressBar = document.getElementById("boot-progress-bar");
+const bootPercent = document.getElementById("boot-percent");
+const yearNode = document.getElementById("year");
 const menuButton = document.querySelector(".menu-btn");
-const nav = document.querySelector(".site-nav");
-const navLinks = document.querySelectorAll(".site-nav a");
+const topNav = document.querySelector(".topnav");
+const topNavLinks = document.querySelectorAll(".topnav a");
 
-if (menuButton && nav) {
+if (menuButton && topNav) {
   menuButton.addEventListener("click", () => {
-    nav.classList.toggle("open");
+    topNav.classList.toggle("open");
   });
 
-  navLinks.forEach((link) => {
-    link.addEventListener("click", () => nav.classList.remove("open"));
+  topNavLinks.forEach((link) => {
+    link.addEventListener("click", () => topNav.classList.remove("open"));
   });
+}
+
+if (yearNode) {
+  yearNode.textContent = String(new Date().getFullYear());
 }
 
 const revealItems = document.querySelectorAll(".reveal");
@@ -22,14 +30,28 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  {
-    threshold: 0.16,
-  }
+  { threshold: 0.18 }
 );
-
 revealItems.forEach((item) => observer.observe(item));
 
-const yearNode = document.getElementById("year");
-if (yearNode) {
-  yearNode.textContent = String(new Date().getFullYear());
-}
+let progress = 0;
+const bootTimer = setInterval(() => {
+  progress += Math.floor(Math.random() * 8) + 6;
+  if (progress > 100) {
+    progress = 100;
+  }
+
+  if (bootProgressBar) {
+    bootProgressBar.style.width = `${progress}%`;
+  }
+  if (bootPercent) {
+    bootPercent.textContent = `${progress}%`;
+  }
+
+  if (progress >= 100) {
+    clearInterval(bootTimer);
+    if (bootSequence) {
+      setTimeout(() => bootSequence.classList.add("hidden"), 260);
+    }
+  }
+}, 90);

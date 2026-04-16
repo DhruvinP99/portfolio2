@@ -3,32 +3,48 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dhruvin Patel | AI & Clinical Data Portfolio</title>
+    <title>Dhruvin Patel | AI Command Portfolio</title>
     <meta
       name="description"
-      content="Portfolio of Dhruvin Patel, MS Information Technology student and research assistant focused on AI, clinical data science, and biomedical machine learning."
+      content="Immersive command-center style portfolio for Dhruvin Patel, focused on AI, clinical informatics, and biomedical machine learning."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="bg-orb orb-1"></div>
-    <div class="bg-orb orb-2"></div>
-    <div class="bg-orb orb-3"></div>
+    <div id="boot-sequence" aria-hidden="true">
+      <div class="boot-noise"></div>
+      <div class="boot-panel">
+        <p class="boot-line">INITIALIZING PORTFOLIO CORE...</p>
+        <p class="boot-line">Loading neural experience modules</p>
+        <p class="boot-line">Decrypting clinical AI projects</p>
+        <div class="boot-progress-wrap">
+          <div class="boot-progress-bar" id="boot-progress-bar"></div>
+        </div>
+        <p class="boot-percent" id="boot-percent">0%</p>
+      </div>
+    </div>
 
-    <header class="site-header">
-      <div class="container nav-wrap">
-        <a class="brand" href="#home">Dhruvin Patel</a>
-        <button class="menu-btn" aria-label="Toggle navigation">Menu</button>
-        <nav class="site-nav">
+    <div class="world-grid"></div>
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <div class="glow glow-c"></div>
+
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="#home" class="brand">
+          <span class="brand-mark"></span>
+          <span class="brand-text">DHRUVIN//NODE</span>
+        </a>
+        <button class="menu-btn" aria-label="Toggle navigation">MENU</button>
+        <nav class="topnav">
           <a href="#about">About</a>
-          <a href="#experience">Experience</a>
-          <a href="#research">Research</a>
+          <a href="#mission">Mission Logs</a>
           <a href="#projects">Projects</a>
           <a href="#publications">Publications</a>
           <a href="#contact">Contact</a>
@@ -38,207 +54,167 @@
 
     <main id="home">
       <section class="hero container reveal">
-        <p class="eyebrow">AI • Clinical Informatics • Biomedical NLP</p>
+        <div class="hero-kicker">SECURE CHANNEL // HEALTHCARE AI PORTFOLIO</div>
+        <p class="hero-url">HTTPS://DHRUVIN-PATEL/CORE/AI/CLINICAL/PORTFOLIO</p>
         <h1>
-          Building intelligent healthcare systems with
-          <span class="gradient-text">data, models, and impact.</span>
+          Building futuristic
+          <span>AI systems for real clinical impact</span>
         </h1>
         <p class="hero-copy">
-          MS Information Technology (Data Management) student at Loyola University
-          Chicago and research assistant developing machine learning systems for
-          clinical decision support, precision dosing, and biomedical reasoning.
+          MS Information Technology student at Loyola University Chicago and
+          research assistant crafting machine learning systems for outbreak
+          forecasting, precision dosing, biomedical NLP, and clinical decision
+          support.
         </p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="mailto:dpatel96@luc.edu">Let's Connect</a>
-          <a class="btn btn-ghost" href="#research">View Research Work</a>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#mission">Enter Mission Logs</a>
+          <a class="btn btn-outline" href="mailto:dpatel96@luc.edu">Transmit Message</a>
         </div>
-        <div class="stats-grid">
-          <article>
-            <h3>50,000+</h3>
-            <p>weekly ILI records modeled for forecasting</p>
+
+        <div class="hud-grid">
+          <article class="hud-card">
+            <p class="hud-label">Prediction Gain</p>
+            <h3>+18%</h3>
+            <p>accuracy lift vs ARIMA (ILI forecasting)</p>
           </article>
-          <article>
+          <article class="hud-card">
+            <p class="hud-label">RMSE Drop</p>
             <h3>63%</h3>
-            <p>RMSE reduction with transformer time-series model</p>
+            <p>reduced from 300 to 110 in transformer model</p>
           </article>
-          <article>
+          <article class="hud-card">
+            <p class="hud-label">Data Scale</p>
+            <h3>50k+</h3>
+            <p>weekly records processed for modeling</p>
+          </article>
+          <article class="hud-card">
+            <p class="hud-label">Sites Integrated</p>
             <h3>5</h3>
-            <p>institutions integrated in vancomycin dosing pipeline</p>
+            <p>multi-institution vancomycin pipeline sources</p>
           </article>
         </div>
       </section>
 
       <section id="about" class="section container reveal">
         <div class="section-head">
-          <p class="eyebrow">About</p>
-          <h2>Focused on real-world healthcare AI outcomes</h2>
+          <p class="section-tag">[IDENTITY]</p>
+          <h2>Operator profile</h2>
         </div>
-        <div class="glass-card about-card">
+        <div class="panel">
+          <div class="terminal-title">PROFILE.LOG</div>
           <p>
-            I work at the intersection of clinical data science, machine
-            learning, and translational medicine. My work includes transformer
-            forecasting, computer vision diagnostics, Bayesian pharmacokinetics,
-            AKI staging logic, and knowledge graph-enhanced LLM reasoning.
+            I work at the intersection of AI and healthcare with a strong focus
+            on turning complex, messy real-world data into practical systems
+            clinicians can trust.
           </p>
           <p>
-            I enjoy turning noisy real-world health data into reliable systems
-            that support earlier intervention, safer dosing, and better
-            patient-level insight.
+            My work spans transformer forecasting, computer vision diagnostics,
+            Bayesian pharmacokinetics, AKI staging pipelines, and
+            knowledge-graph-enhanced LLM reasoning.
           </p>
         </div>
       </section>
 
-      <section id="experience" class="section container reveal">
+      <section id="mission" class="section container reveal">
         <div class="section-head">
-          <p class="eyebrow">Experience</p>
-          <h2>Research and clinical data leadership</h2>
+          <p class="section-tag">[MISSION LOGS]</p>
+          <h2>Research operations</h2>
         </div>
-        <div class="timeline">
-          <article class="timeline-item glass-card">
-            <p class="meta">Jun 2024 – Present · Chicago, IL</p>
-            <h3>Research Assistant · Loyola University Chicago</h3>
-            <ul>
-              <li>
-                Built transformer models for influenza-like illness forecasting,
-                reducing RMSE from 300 to 110 and improving long-horizon trend
-                capture.
-              </li>
-              <li>
-                Developed computer vision biomarkers from eye movement videos to
-                support early Parkinson's disease detection.
-              </li>
-              <li>
-                Designed Bayesian AUC/MIC algorithms and multi-site clinical
-                pipelines for personalized vancomycin dosing.
-              </li>
-            </ul>
-          </article>
-          <article class="timeline-item glass-card">
-            <p class="meta">Jul 2025 – Present · Chicago, IL</p>
-            <h3>Research Assistant · Northwestern University</h3>
-            <ul>
-              <li>
-                Engineered EHR code to compute daily Acute Physiology Score time
-                series for critical care risk profiling.
-              </li>
-              <li>
-                Evaluated ML trajectory classifiers to predict VAP treatment
-                outcomes and identify potential treatment failure earlier.
-              </li>
-            </ul>
-          </article>
-          <article class="timeline-item glass-card">
-            <p class="meta">Jan 2023 – Aug 2023 · Gujarat</p>
-            <h3>Clinical Laboratory Technician · Prime Laboratory</h3>
-            <ul>
-              <li>
-                Performed blood sample processing and laboratory workflows with
-                quality, safety, and labeling precision.
-              </li>
-              <li>
-                Supported routine diagnostics and compliance across clinical lab
-                operations.
-              </li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section id="research" class="section container reveal">
-        <div class="section-head">
-          <p class="eyebrow">Research Highlights</p>
-          <h2>Selected projects in AI for healthcare</h2>
-        </div>
-        <div class="card-grid">
-          <article class="glass-card work-card">
-            <h3>Transformer-Based ILI Forecasting</h3>
+        <div class="mission-grid">
+          <article class="mission-card">
+            <p class="mission-index">LOG_01</p>
+            <h3>Transformer ILI Forecasting</h3>
             <p>
-              Forecasted influenza-like illness trends using PyTorch
-              transformers; improved prediction accuracy by 18% over ARIMA and
-              outperformed LSTM on long-term dependencies.
+              Built PyTorch transformer pipelines for influenza-like illness
+              forecasting across 50,000+ weekly records, reducing RMSE by 63%
+              and improving trend foresight.
             </p>
-            <span>Python · PyTorch · NumPy · Pandas</span>
+            <span>Python · PyTorch · Time-Series AI</span>
           </article>
-          <article class="glass-card work-card">
-            <h3>Parkinson's Diagnosis via Eye Movement Analysis</h3>
+          <article class="mission-card">
+            <p class="mission-index">LOG_02</p>
+            <h3>Parkinson's Eye-Movement Detection</h3>
             <p>
-              Built a vision pipeline to extract saccade velocity and regain
-              rate biomarkers from eye-tracking videos for non-invasive early
-              diagnosis support.
+              Engineered a computer vision workflow extracting saccade velocity
+              and regain rate biomarkers from eye-tracking videos to support
+              non-invasive diagnosis.
             </p>
-            <span>OpenCV · Eye-Tracking SDK · Clinical CV</span>
+            <span>OpenCV · Clinical CV · Biomarker Extraction</span>
           </article>
-          <article class="glass-card work-card">
-            <h3>Vancomycin Bayesian Dosing Optimization</h3>
+          <article class="mission-card">
+            <p class="mission-index">LOG_03</p>
+            <h3>Bayesian Vancomycin Optimization</h3>
             <p>
-              Created a Bayesian algorithm for AUC/MIC estimation with
-              patient-specific concentration-time data; benchmarked against
-              commercial tools for ICU precision dosing.
+              Developed Bayesian AUC/MIC estimation models using concentration
+              time data to personalize ICU dosing and benchmarked against
+              commercial PK tools.
             </p>
-            <span>Bayesian Inference · Pharmacokinetics · ICU Data</span>
+            <span>Bayesian Inference · ICU Data · Pharmacokinetics</span>
           </article>
-          <article class="glass-card work-card">
-            <h3>Multi-Institutional Dosing Data Pipeline</h3>
+          <article class="mission-card">
+            <p class="mission-index">LOG_04</p>
+            <h3>Multi-Site Dosing Data Fusion</h3>
             <p>
-              Unified dosing and lab datasets across LUMC, UIC, UChicago, Mayo,
-              and MIMIC-IV to identify subtherapeutic and supratherapeutic
-              exposure linked to AKI staging.
+              Unified clinical dosing and lab records from LUMC, UIC, UChicago,
+              Mayo, and MIMIC-IV for cross-institution precision dosing and AKI
+              exposure analysis.
             </p>
-            <span>Pandas · EDA · Clinical Data Integration</span>
+            <span>Data Integration · EDA · Clinical Pipelines</span>
           </article>
-          <article class="glass-card work-card">
-            <h3>AKI Staging Detection with KDIGO Criteria</h3>
+          <article class="mission-card">
+            <p class="mission-index">LOG_05</p>
+            <h3>AKI Staging with KDIGO</h3>
             <p>
-              Implemented baseline SCr estimation via CKD-EPI 2021 and MDRD to
-              compare AKI staging reliability in retrospective clinical records.
+              Implemented robust AKI staging detection with CKD-EPI 2021 and
+              MDRD baseline SCr estimation to compare retrospective reliability
+              in clinical datasets.
             </p>
-            <span>KDIGO · CKD-EPI · MDRD · Clinical Analytics</span>
+            <span>KDIGO · CKD-EPI · MDRD · AKI Analytics</span>
           </article>
-          <article class="glass-card work-card">
-            <h3>Knowledge Graph–Enhanced LLM Reasoning</h3>
+          <article class="mission-card">
+            <p class="mission-index">LOG_06</p>
+            <h3>PrimeKG-Enhanced LLM Reasoning</h3>
             <p>
-              Used PrimeKG to inject structured biomedical relationships into
-              LLM workflows, improving reasoning over drug-disease-gene
-              interactions.
+              Investigated biomedical knowledge graph grounding for LLMs to
+              improve reasoning across drug, disease, and gene relationships.
             </p>
-            <span>LLMs · Knowledge Graphs · Neo4j · PyTorch</span>
+            <span>LLMs · PrimeKG · Neo4j · Graph Reasoning</span>
           </article>
         </div>
       </section>
 
       <section id="projects" class="section container reveal">
         <div class="section-head">
-          <p class="eyebrow">Academic Projects</p>
-          <h2>Engineering beyond the lab</h2>
+          <p class="section-tag">[PROJECT ARCHIVE]</p>
+          <h2>Academic build set</h2>
         </div>
-        <div class="projects-grid">
-          <article class="project glass-card">
+        <div class="archive-grid">
+          <article class="archive-card">
             <h3>CRISPR-Cas9 Off-Target Prediction</h3>
             <p>
-              Designed sgRNA-DNA encoding and ML model stack that improved
+              Designed novel sgRNA-DNA encoding and model stack that improved
               off-target prediction accuracy by 27%.
             </p>
           </article>
-          <article class="project glass-card">
-            <h3>BioNLP Shared Task: Problem List Summarization</h3>
+          <article class="archive-card">
+            <h3>BioNLP Shared Task Summarization</h3>
             <p>
-              Fine-tuned BERT and BioClinicalBERT for concise clinical problem
-              list generation with stronger ROUGE and BERTScore metrics.
+              Fine-tuned BERT and BioClinicalBERT for clinical problem list
+              summarization with stronger ROUGE and BERTScore outcomes.
             </p>
           </article>
-          <article class="project glass-card">
+          <article class="archive-card">
             <h3>Character-Driven LLM Simulation</h3>
             <p>
-              Built prompt-guided LLM simulation workflows for controlled
-              behavioral outputs and narrative consistency.
+              Built prompt-guided simulation flows for controlled behavioral
+              output and narrative consistency in LLM responses.
             </p>
           </article>
-          <article class="project glass-card">
-            <h3>Student Budget Management Web App</h3>
+          <article class="archive-card">
+            <h3>Student Budget Web Application</h3>
             <p>
-              Developed a full student budgeting application with expense
-              tracking, categories, and data visualization for personal finance
-              awareness.
+              Created a practical finance app for student expense tracking,
+              category insights, and budget monitoring dashboards.
             </p>
           </article>
         </div>
@@ -246,86 +222,65 @@
 
       <section id="publications" class="section container reveal">
         <div class="section-head">
-          <p class="eyebrow">Publications & Posters</p>
-          <h2>Scholarly contributions</h2>
+          <p class="section-tag">[KNOWLEDGE BROADCAST]</p>
+          <h2>Publications and presentations</h2>
         </div>
-        <div class="pub-wrap">
-          <article class="glass-card">
-            <h3>Publications</h3>
+        <div class="broadcast-wrap">
+          <article class="panel">
+            <div class="terminal-title">PUBLICATION</div>
+            <p>
+              <strong
+                >Artificial Intelligence in Medication Management and Drug Dosing
+                in Critical Care</strong
+              >
+              — Journal of Translational Critical Care Medicine (Review article).
+            </p>
+          </article>
+          <article class="panel">
+            <div class="terminal-title">POSTERS</div>
             <ul>
               <li>
-                <strong>Artificial Intelligence in Medication Management and
-                Drug Dosing in Critical Care</strong> — Journal of Translational
-                Critical Care Medicine (Review Article)
+                Melanopsin-Derived Pupillary Light Reflex Analysis in
+                Parkinson's Detection — IMIA MedInfo 2025
+              </li>
+              <li>
+                Melanopsin-Derived Pupillary Light Reflex Analysis (Full) — AMIA
+                Annual Symposium 2025
+              </li>
+              <li>
+                Bayesian Two-Compartment Vancomycin AUC24 Calculation — AMIA
+                Annual Symposium 2025
               </li>
             </ul>
           </article>
-          <article class="glass-card">
-            <h3>Poster Presentations</h3>
-            <ul>
-              <li>
-                A Computer Vision Approach for Melanopsin-Derived Pupillary
-                Light Reflex Analysis in Parkinson's Disease Detection — IMIA
-                MedInfo 2025
-              </li>
-              <li>
-                A Computer Vision Approach for Melanopsin-Derived Pupillary
-                Light Reflex Analysis in Parkinson's Disease Detection (Full) —
-                AMIA Annual Symposium 2025
-              </li>
-              <li>
-                A Bayesian-Driven Two-Compartment Model Algorithm for
-                Vancomycin AUC24 Calculation — AMIA Annual Symposium 2025
-              </li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section id="skills" class="section container reveal">
-        <div class="section-head">
-          <p class="eyebrow">Skills</p>
-          <h2>Technical stack</h2>
-        </div>
-        <div class="skill-cloud glass-card">
-          <span>Python</span><span>SQL</span><span>PyTorch</span
-          ><span>TensorFlow</span><span>Scikit-learn</span
-          ><span>Transformers</span><span>BERT</span
-          ><span>BioClinicalBERT</span><span>LLM Fine-tuning</span
-          ><span>Prompt Engineering</span><span>RAG</span
-          ><span>Knowledge Graphs</span><span>Neo4j</span
-          ><span>Pandas</span><span>NumPy</span
-          ><span>Clinical NLP</span><span>Data Cleaning</span
-          ><span>EDA</span><span>Feature Engineering</span
-          ><span>Jupyter Notebook</span><span>Git</span><span>Linux</span
-          ><span>Docker</span><span>Precision Dosing</span
-          ><span>Clinical Decision Support</span>
         </div>
       </section>
 
       <section class="section container reveal">
         <div class="section-head">
-          <p class="eyebrow">Education</p>
-          <h2>Loyola University Chicago</h2>
+          <p class="section-tag">[SKILL MATRIX]</p>
+          <h2>Capabilities</h2>
         </div>
-        <div class="glass-card edu-card">
-          <h3>MS in Information Technology (Data Management)</h3>
-          <p>Jan 2024 – Dec 2025 · Chicago, IL</p>
-          <p>
-            Coursework includes computer forensics, database administration,
-            machine learning, data mining, NLP, deep learning, big data
-            analysis, and LLM seminar.
-          </p>
+        <div class="skill-matrix panel">
+          <span>Python</span><span>SQL</span><span>PyTorch</span
+          ><span>TensorFlow</span><span>Scikit-learn</span
+          ><span>Transformers</span><span>Clinical NLP</span><span>BERT</span
+          ><span>BioClinicalBERT</span><span>Prompt Engineering</span
+          ><span>RAG</span><span>Knowledge Graphs</span><span>Neo4j</span
+          ><span>Pandas</span><span>NumPy</span><span>EDA</span
+          ><span>Feature Engineering</span><span>ICU Data Analysis</span
+          ><span>Precision Dosing</span><span>Git</span><span>Linux</span
+          ><span>Docker</span>
         </div>
       </section>
 
       <section id="contact" class="section container reveal">
-        <div class="contact-card">
-          <p class="eyebrow">Contact</p>
-          <h2>Open to research and engineering collaborations</h2>
+        <div class="contact-box">
+          <p class="section-tag">[OPEN CHANNEL]</p>
+          <h2>Ready for research and engineering collaborations</h2>
           <p>
-            If you are building impactful AI for healthcare, I would love to
-            collaborate.
+            Reach out if you are building AI systems in healthcare, biomedical
+            reasoning, or clinical decision support.
           </p>
           <div class="contact-links">
             <a href="mailto:dpatel96@luc.edu">dpatel96@luc.edu</a>
@@ -335,12 +290,9 @@
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container">
-        <p>
-          © <span id="year"></span> Dhruvin Patel · Built with intent, data, and
-          care.
-        </p>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> DHRUVIN//NODE // ALL SYSTEMS ACTIVE</p>
       </div>
     </footer>
 
